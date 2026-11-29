@@ -1,11 +1,6 @@
 <div align="center">
 
-# Guilherme Messias
-
-### Do problema ao deploy.
-
-Desenvolvedor Full Stack construindo produtos digitais completos,  
-da interface e regras de negócio ao banco de dados, testes e publicação.
+Construindo e colocando software real no ar: desde o desenvolvimento de sistemas corporativos em produção a aplicações próprias com integrações externas, agendamentos, autenticação e testes automatizados.
 
 <br />
 
@@ -52,7 +47,7 @@ da interface e regras de negócio ao banco de dados, testes e publicação.
 
 Gosto de transformar problemas e ideias em aplicações que possam ser realmente utilizadas.
 
-Atuo em diferentes etapas do desenvolvimento de software: entendimento do problema, definição de regras de negócio, construção de interfaces, desenvolvimento de APIs, modelagem e persistência de dados, autenticação, integrações externas, testes e deploy.
+Já atuei em diferentes etapas do desenvolvimento de software: entendimento do problema, definição de regras de negócio, construção de interfaces, desenvolvimento de APIs, modelagem e persistência de dados, autenticação, integrações externas, testes e deploy.
 
 Nos meus projetos, procuro construir fluxos completos. Isso inclui decisões como estruturar entidades e relacionamentos, validar dados, tratar estados da aplicação, integrar serviços externos, automatizar processos e garantir o comportamento esperado por meio de testes.
 
@@ -63,8 +58,8 @@ Atualmente atuo como estagiário no desenvolvimento e evolução de sistemas cor
 ## Atualmente
 
 - Atuando profissionalmente no desenvolvimento e evolução de sistemas corporativos
-- Desenvolvendo e estruturando APIs modulares em NestJS no projeto DevSnap
-- Explorando o ecossistema Java (Spring Boot) para arquiteturas de backend
+- Explorando o ecossistema Java (Spring Boot e Groovy/Grails) para arquiteturas de backend
+- Cursando segundo semestre de Ciência da Computação 
 
 ---
 
@@ -216,14 +211,6 @@ O sistema possui autenticação, regras de negócio baseadas no estado da decis�
 
 # Outros projetos
 
-### 📚 Skillshelf
-
-Aplicação para organização de cursos, materiais e anotações, desenvolvida em PHP seguindo arquitetura MVC.
-
-`PHP` `SQLite` `HTML` `Tailwind CSS`
-
-[Ver repositório](https://github.com/guilherme-messias/skillshelfF)
-
 ### ✍️ FormataX
 
 Ferramenta web para padronização e transformação de textos, com recursos de remoção de acentos, pontuação e capitalização.
@@ -236,29 +223,30 @@ Ferramenta web para padronização e transformação de textos, com recursos de 
 
 # Tecnologias
 
-## Desenvolvimento de interfaces
-
-<p>
-  <img
-    src="https://skillicons.dev/icons?i=angular,ts,react,nextjs,html,css,tailwind,sass"
-    alt="Tecnologias de frontend"
-  />
-</p>
-
 ## Backend e APIs
 
 <p>
   <img
-    src="https://skillicons.dev/icons?i=nestjs,nodejs,express,java,spring"
+    src="https://skillicons.dev/icons?i=java,spring,nestjs,nodejs"
     alt="Tecnologias de backend"
   />
 </p>
+
+## Desenvolvimento de interfaces
+
+<p>
+  <img
+    src="https://skillicons.dev/icons?i=ts,react,angular,nextjs"
+    alt="Tecnologias de frontend"
+  />
+</p>
+
 
 ## Dados e infraestrutura
 
 <p>
   <img
-    src="https://skillicons.dev/icons?i=postgres,prisma,sqlite,docker,vercel"
+    src="https://skillicons.dev/icons?i=postgres,mysql,prisma,docker"
     alt="Banco de dados e infraestrutura"
   />
 </p>
@@ -267,7 +255,7 @@ Ferramenta web para padronização e transformação de textos, com recursos de 
 
 <p>
   <img
-    src="https://skillicons.dev/icons?i=jest,vitest,cypress,git,github,postman,figma"
+    src="https://skillicons.dev/icons?i=jest,vitest,cypress,git,github,figma"
     alt="Testes e ferramentas"
   />
 </p>
@@ -280,20 +268,18 @@ Ferramenta web para padronização e transformação de textos, com recursos de 
   <tr>
     <td>
       <img
-        src="https://github-readme-stats-nu-ecru.vercel.app/api?username=guilherme-messias&show_icons=true&hide_border=true&rank_icon=github&hide_rank=true"
+        src="https://github-stats-extended.vercel.app/api?username=guilherme-messias&show_icons=true&hide_border=true&rank_icon=github&hide_rank=true"
         alt="Estatísticas do GitHub de Guilherme Messias"
       />
     </td>
     <td>
       <img
-        src="https://github-readme-stats-nu-ecru.vercel.app/api/top-langs/?username=guilherme-messias&layout=compact&hide_border=true&langs_count=6"
+        src="https://github-stats-extended.vercel.app/api/top-langs/?username=guilherme-messias&layout=compact&hide_border=true&langs_count=6"
         alt="Linguagens mais utilizadas nos repositórios"
       />
     </td>
   </tr>
 </table>
-
-> As linguagens exibidas representam os repositórios públicos e não definem, isoladamente, meu nível de experiência ou área de atuação. 
 
 ---
 
@@ -301,7 +287,7 @@ Ferramenta web para padronização e transformação de textos, com recursos de 
 
 ## Vamos construir algo?
 
-Estou aberto a oportunidades e conexões em **desenvolvemento de software**.
+Sempre aberto a oportunidades, projetos e conexões em **desenvolvimento**.
 
 <a href="mailto:guilherme.messias.br@gmail.com">
   <img
@@ -316,10 +302,4 @@ Estou aberto a oportunidades e conexões em **desenvolvemento de software**.
     alt="Conectar no LinkedIn"
   />
 </a>
-
-<br />
-<br />
-
-**Do problema ao deploy.**
-
 </div>
