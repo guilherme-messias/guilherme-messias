@@ -1,21 +1,5 @@
 # 👋 Olá! Sou Guilherme Messias
 
-
-<div align="center">
-
-Construindo e colocando software real no ar: desde o desenvolvimento de sistemas corporativos em produção a aplicações próprias com integrações externas, agendamentos, autenticação e testes automatizados.
-
-<br />
-
-<a href="https://linkedin.com/in/guilhermemessiasdev">
-  <img src="https://img.shields.io/badge/LinkedIn-Perfil_profissional-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:guilherme.messias.br@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Entrar_em_contato-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-</a>
-
-</div>
-
 <div align="center">
 
 ## Navegação
@@ -48,21 +32,17 @@ Construindo e colocando software real no ar: desde o desenvolvimento de sistemas
 
 ## Sobre mim
 
-Gosto de transformar problemas e ideias em aplicações que possam ser realmente utilizadas.
+Gosto de entender como as coisas funcionam por baixo dos panos e transformar requisitos reais em aplicações bem estruturadas. Tenho experiência atuando de ponta a ponta: modelagem de banco de dados, construção de APIs, interfaces web, autenticação OAuth/JWT, integrações externas, testes automatizados e deploy.
 
-Já atuei em diferentes etapas do desenvolvimento de software: entendimento do problema, definição de regras de negócio, construção de interfaces, desenvolvimento de APIs, modelagem e persistência de dados, autenticação, integrações externas, testes e deploy.
-
-Nos meus projetos, procuro construir fluxos completos. Isso inclui decisões como estruturar entidades e relacionamentos, validar dados, tratar estados da aplicação, integrar serviços externos, automatizar processos e garantir o comportamento esperado por meio de testes.
-
-Atualmente atuo como estagiário no desenvolvimento e evolução de sistemas corporativos e plataformas de software, participando da construção de funcionalidades que envolvem interface, backend, dados, integrações e qualidade.
+No dia a dia, priorizo decisões que facilitem a manutenção e o "dia 2" do software — validação de regras de negócio, migrações versionadas, conteinerização com Docker e automação de fluxos.
 
 ---
 
 ## Atualmente
 
-- Atuando profissionalmente no desenvolvimento e evolução de sistemas corporativos
-- Explorando o ecossistema Java (Spring Boot e Groovy/Grails) para arquiteturas de backend
-- Cursando segundo semestre de Ciência da Computação 
+- **Estágio em Desenvolvimento de Software na Solution SA:** evolução e manutenção de sistemas voltados à automatização de fluxos de transferência veicular (`React`, `Groovy/Grails`, `MySQL`, `Git`).
+- **Foco em back-end com Java:** construindo o **DevSnap**, uma aplicação de revisão espaçada para desenvolvedores (`Spring Boot`, `LangChain4j`, `Spring Security`, `PostgreSQL`, `Flyway`, `OpenAPI/Swagger`, `Testcontainers`, `Docker`).
+- **Graduação:** cursando Ciência da Computação, com interesse em fundamentos (estruturas de dados, algoritmos, sistemas operacionais e arquitetura).
 
 ---
 
@@ -133,17 +113,22 @@ O projeto possui modo de revisão focada, captura rápida de anotações, histó
 
 **Destaques técnicos**
 
-- Frontend Angular com componentes standalone e Signals
-- API REST desenvolvida com NestJS
-- Persistência com PostgreSQL e Prisma
-- Validação rigorosa com Zod e tratamento global de exceções
+- Frontend Angular com componentes standalone e Signals, em SPA sem SSR
+- API REST em Java 21 com Spring Boot, Spring Web e Spring Security
+- Persistência com PostgreSQL 17, Spring Data JPA e migrações Flyway
+- Autenticação OAuth2 Resource Server com JWT HS256 e Argon2 para senhas
+- Validação com Jakarta Bean Validation e DTOs em Java `record`
+- Camada de IA com LangChain4j para rascunhos e resumos, com auditoria de uso
+- Documentação OpenAPI com Springdoc (`/swagger-ui.html` e `/v3/api-docs`)
 - Relacionamentos entre episódios, anotações e revisões
-- Testes automatizados de endpoints (Vitest / Supertest)
-- Arquitetura modular separando domínio, aplicação e infraestrutura
+- Testes com JUnit 5, Mockito, Spring Boot Test e Testcontainers/PostgreSQL
+- Arquitetura organizada em domínio, aplicação e infraestrutura
+- Build com Spotless, Docker multi-stage e cache/rate limit por portas
+- Estado persistente local no navegador limitado a UI e rascunhos
 
 **Tecnologias**
 
-`Angular`  `Nest.js` `TypeScript` `RxJS` `Signals` `Angular Material` `Tailwind CSS`
+`Angular` `TypeScript` `RxJS` `Signals` `Java 21` `Spring Boot` `Spring Security` `PostgreSQL 17` `Spring Data JPA` `Flyway` `LangChain4j` `JWT` `Argon2` `JUnit 5` `Mockito` `Testcontainers` `Docker` `Spotless`
 
 <p>
  <a href="https://devsnap-5690.onrender.com/">
@@ -230,7 +215,7 @@ Ferramenta web para padronização e transformação de textos, com recursos de 
 
 <p>
   <img
-    src="https://skillicons.dev/icons?i=java,spring,nestjs,nodejs"
+    src="https://skillicons.dev/icons?i=java,spring,nodejs,express,nestjs"
     alt="Tecnologias de backend"
   />
 </p>
